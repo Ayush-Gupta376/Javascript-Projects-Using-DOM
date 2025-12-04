@@ -1,2 +1,4 @@
 # Javascript-Projects-Using-DOM
-projects.js
+ # project 1 
+ Adding a functionality of changing when background color when there is click on the color boxes.
+ We used DOM manipulation to add this functionality,
